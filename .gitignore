@@ -1,0 +1,37 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Frontend
+node_modules/
+
+# Model weights and archives
+*.pth
+*.pt
+*.zip
+*.ckpt
+
+# Credentials
+.env
+.env.*
+kaggle.json
+*.pem
+
+# Patient data and generated reports
+uploads/
+reports/
+dataset/*.csv
+*.pdf
+000*.png
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporarily withheld research assets
+results/v2/gradcam_examples/
+docs/preprocessed_samples.png
+results/**/*.npz

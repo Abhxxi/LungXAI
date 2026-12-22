@@ -1,0 +1,14 @@
+{
+"Atelectasis":["Part of a lung has lost air and expanded less than usual.","Small areas may cause no symptoms. Larger areas can affect breathing.","MedlinePlus","https://medlineplus.gov/ency/article/000065.htm"],
+"Effusion":["Fluid collects in the thin space between the lung and chest wall.","Possible symptoms include breathlessness and pain on a deep breath.","MedlinePlus","https://medlineplus.gov/ency/article/000086.htm"],
+"Infiltration":["A broad dataset label for an area that appears denser than expected on an X-ray.","Symptoms depend on the cause. This label alone cannot establish an infection.","Fleischner Society","https://pmc.ncbi.nlm.nih.gov/articles/PMC10902601/"],
+"Mass":["A larger focal opacity. This model does not measure its size or determine its cause.","Symptoms vary. The score cannot distinguish a benign change from cancer.","Fleischner Society","https://pmc.ncbi.nlm.nih.gov/articles/PMC10902601/"],
+"Nodule":["A small rounded spot in the lung. A nodule has several possible causes.","A nodule may be found incidentally. A score cannot determine whether it is cancer.","American Cancer Society","https://www.cancer.org/cancer/types/lung-cancer/detection-diagnosis-staging/lung-nodules.html"],
+"Pneumonia":["An infection that inflames lung tissue and can fill air spaces with fluid.","Symptoms can include cough, fever and shortness of breath.","NHS","https://www.nhs.uk/conditions/pneumonia/"],
+"Pneumothorax":["Air collects between the lung and chest wall and can cause the lung to collapse.","Sudden chest pain and breathlessness can occur.","MedlinePlus","https://medlineplus.gov/ency/article/000087.htm"],
+"Consolidation":["Air in part of the lung is replaced by material such as fluid, making that area look denser.","Symptoms depend on the cause. This pattern alone cannot confirm pneumonia.","Fleischner Society","https://pmc.ncbi.nlm.nih.gov/articles/PMC10902601/"],
+"Edema":["Fluid builds up within the lungs, which can interfere with breathing.","Breathlessness may worsen when lying down. Sudden onset can be an emergency.","Cleveland Clinic","https://my.clevelandclinic.org/health/diseases/24218-pulmonary-edema"],
+"Emphysema":["Damage to the tiny air sacs in the lungs makes it harder to move air out.","Shortness of breath during activity and a persistent cough can occur.","MedlinePlus","https://medlineplus.gov/emphysema.html"],
+"Fibrosis":["Scarring can make lung tissue stiff and limit expansion.","Possible symptoms include shortness of breath with activity and a dry cough.","MedlinePlus","https://medlineplus.gov/pulmonaryfibrosis.html"],
+"Pleural_Thickening":["The thin lining around the lung or chest wall appears thicker than usual.","Extensive thickening can restrict breathing. This model cannot measure extent.","Asthma + Lung UK","https://www.asthmaandlung.org.uk/conditions/asbestos-related-conditions/diffuse-pleural-thickening"]
+}

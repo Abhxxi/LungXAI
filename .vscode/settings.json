@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": ".venv",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/node_modules": true
+  }
+}

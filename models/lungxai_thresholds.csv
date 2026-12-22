@@ -1,0 +1,13 @@
+Disease,Threshold,Source
+Atelectasis,0.3709087371826172,Original validation thresholds
+Effusion,0.4803110659122467,Original validation thresholds
+Infiltration,0.3279910981655121,Original validation thresholds
+Mass,0.3540979921817779,Original validation thresholds
+Nodule,0.2916865348815918,Original validation thresholds
+Pneumonia,0.2065737545490265,Original validation thresholds
+Pneumothorax,0.3412531316280365,Original validation thresholds
+Consolidation,0.3506437242031097,Original validation thresholds
+Edema,0.4163812696933746,Original validation thresholds
+Emphysema,0.293809562921524,Original validation thresholds
+Fibrosis,0.2557152211666107,Original validation thresholds
+Pleural_Thickening,0.2233770787715912,Original validation thresholds

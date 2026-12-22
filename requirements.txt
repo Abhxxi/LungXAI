@@ -1,0 +1,7 @@
+# Install torch==2.11.0 and torchvision==0.26.0 before this file. See launch.py.
+torchxrayvision==1.5.7
+fastapi==0.141.1
+uvicorn==0.52.1
+numpy==2.3.5
+pillow==13.0.0
+reportlab==4.4.10

@@ -1,0 +1,55 @@
+{
+    "project_name": "LungXAI",
+    "model_version": "V2",
+    "architecture": "DenseNet121",
+    "framework": "PyTorch",
+    "pretraining": "CheXpert",
+    "image_size": 224,
+    "input_channels": 1,
+    "classification_type": "multi-label",
+    "classes": [
+        "Atelectasis",
+        "Effusion",
+        "Infiltration",
+        "Mass",
+        "Nodule",
+        "Pneumonia",
+        "Pneumothorax",
+        "Consolidation",
+        "Edema",
+        "Emphysema",
+        "Fibrosis",
+        "Pleural_Thickening"
+    ],
+    "thresholds": {
+        "Atelectasis": 0.3709087371826172,
+        "Effusion": 0.4803110659122467,
+        "Infiltration": 0.3279910981655121,
+        "Mass": 0.3540979921817779,
+        "Nodule": 0.2916865348815918,
+        "Pneumonia": 0.2065737545490265,
+        "Pneumothorax": 0.3412531316280365,
+        "Consolidation": 0.3506437242031097,
+        "Edema": 0.4163812696933746,
+        "Emphysema": 0.293809562921524,
+        "Fibrosis": 0.2557152211666107,
+        "Pleural_Thickening": 0.2233770787715912
+    },
+    "preprocessing": {
+        "color_mode": "grayscale",
+        "resize": [
+            224,
+            224
+        ],
+        "normalization": "(pixel / 255) * 2048 - 1024"
+    },
+    "explainability": {
+        "method": "Grad-CAM",
+        "target_layer": "features.denseblock4"
+    },
+    "validation_auc": 0.739374455895435,
+    "scores_calibrated": false,
+    "severity_validated": false,
+    "intended_use": "Academic research prototype",
+    "clinical_use": false
+}

@@ -1,0 +1,18 @@
+{
+  "name": "lungxai-studio",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --external:/dm.woff2 --minify --legal-comments=eof --outfile=public/studio.js",
+    "watch": "npm run build -- --watch",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.468.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
