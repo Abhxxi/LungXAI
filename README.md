@@ -161,17 +161,9 @@ Trained model weights must be obtained separately before running inference. Mode
 
 S Abhinav
 
-Department of Computer Science and Engineering
-
-CHRIST (Deemed to be University), Kengeri Campus
-
-## Project Guide
-
-Prof. Shruti Jalapur
-
 ## Disclaimer
 
-LungXAI is an academic research prototype developed for educational and experimental purposes. It is not a clinically validated medical device and must not be used as a substitute for professional medical diagnosis.
+LungXAI is an academic research prototype developed for educational and experimental purposes. It is not a clinically validated medical device and must not be used as a substitute for professional medical diagnosis. Final Year Project loll
 
 ## License
 
